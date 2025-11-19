@@ -15,7 +15,7 @@ A React app showcasing a collection of books using reusable components, built wi
 
 ## Links
 - **GitHub Repository:** [https://github.com/ThahaniHussain/book-library.git]
-- **Live Website:** [neon-churros-4be850.netlify.app]
+- **Live Website:** https://taupe-otter-5fe82a.netlify.app/
 
 ## Run Locally
 1. Clone the repository
